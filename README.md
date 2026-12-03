@@ -299,7 +299,7 @@ Stopped
 
 ### OUTPUT
 
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/9d4eea18-6a41-4339-8229-01218081ff24" />
+<img width="1488" height="713" alt="image" src="https://github.com/user-attachments/assets/2b5ebbf8-be08-44b1-90c6-ed99c24b6e9d" />
 
 
 
