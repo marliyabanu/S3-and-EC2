@@ -215,7 +215,7 @@ Running
 
 ### OUTPUT
 
-<img width="752" height="340" alt="image" src="https://github.com/user-attachments/assets/cf112e46-12a1-494f-b364-8963e220e786" />
+<img width="1522" height="688" alt="image" src="https://github.com/user-attachments/assets/9cf049c2-79fe-4a81-881c-6cbfa167f650" />
 
 
 ---
@@ -318,4 +318,4 @@ Stopped
 
 The Amazon S3 bucket was created successfully, files were uploaded, an EC2 instance was launched, and the virtual machine was connected successfully.
 
-# CLOUD-STORAGE-CREATION-S3-AND-LAUNCHING-AN-EC2-INSTANCE-IN-AWS-
+
