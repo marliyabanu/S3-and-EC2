@@ -66,8 +66,8 @@ Log in using the following method:
 - Enter the AWS password.
 - Complete the verification process.
 
-<img width="753" height="354" alt="image" src="https://github.com/user-attachments/assets/52dbab78-79ed-4e4e-8356-eec627cbab26" />
 
+<img width="1535" height="722" alt="image" src="https://github.com/user-attachments/assets/2c4f9146-107a-4326-838a-11e1c1897fbe" />
 
 ### Step 3
 
